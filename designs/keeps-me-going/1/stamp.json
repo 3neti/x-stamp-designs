@@ -2,7 +2,7 @@
     "schema": "x-stamp/1",
     "id": "keeps-me-going",
     "revision": 1,
-    "name": "Keeps Me Going",
+    "name": "Double A",
     "width": 1200,
     "height": 630,
     "background": "#F8F0F5",
@@ -25,7 +25,7 @@
             "x": 14,
             "y": 14,
             "width": 275,
-            "height": 232,
+            "height": 250,
             "radius": 22,
             "color": "#FFF8F0",
             "opacity": 0.86
@@ -94,6 +94,28 @@
             "size": 18,
             "color": "#5C4057",
             "max_lines": 2
+        },
+        {
+            "type": "text",
+            "slot": "expiry",
+            "x": 28,
+            "y": 222,
+            "width": 250,
+            "height": 18,
+            "size": 13,
+            "color": "#5C4057",
+            "max_lines": 1
+        },
+        {
+            "type": "text",
+            "slot": "instructions",
+            "x": 28,
+            "y": 238,
+            "width": 250,
+            "height": 16,
+            "size": 12,
+            "color": "#5C4057",
+            "max_lines": 1
         }
     ],
     "customization": {
