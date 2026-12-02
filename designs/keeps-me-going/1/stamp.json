@@ -1,0 +1,111 @@
+{
+    "schema": "x-stamp/1",
+    "id": "keeps-me-going",
+    "revision": 1,
+    "name": "Keeps Me Going",
+    "width": 1200,
+    "height": 630,
+    "background": "#F8F0F5",
+    "foreground": "#5C4057",
+    "font": "assets/fonts/NotoSans.ttf",
+    "layers": [
+        {
+            "type": "image",
+            "x": 0,
+            "y": 0,
+            "width": 1200,
+            "height": 630,
+            "color": "#F8F0F5",
+            "asset": "assets/artwork/keeps-me-going-v1.png",
+            "fit": "cover",
+            "anchor": "center"
+        },
+        {
+            "type": "rectangle",
+            "x": 14,
+            "y": 14,
+            "width": 275,
+            "height": 232,
+            "radius": 22,
+            "color": "#FFF8F0",
+            "opacity": 0.86
+        },
+        {
+            "type": "image",
+            "slot": "provider_logo",
+            "fit": "contain",
+            "x": 28,
+            "y": 20,
+            "width": 36,
+            "height": 36,
+            "color": "#5C4057"
+        },
+        {
+            "type": "text",
+            "slot": "provider_name",
+            "x": 76,
+            "y": 18,
+            "width": 180,
+            "height": 28,
+            "size": 18,
+            "color": "#5C4057",
+            "max_lines": 1
+        },
+        {
+            "type": "text",
+            "slot": "brand",
+            "x": 28,
+            "y": 58,
+            "width": 250,
+            "height": 28,
+            "size": 18,
+            "color": "#5C4057",
+            "max_lines": 1
+        },
+        {
+            "type": "text",
+            "slot": "amount",
+            "x": 28,
+            "y": 90,
+            "width": 250,
+            "height": 52,
+            "size": 34,
+            "color": "#5C4057",
+            "max_lines": 1
+        },
+        {
+            "type": "text",
+            "slot": "recipient",
+            "x": 28,
+            "y": 146,
+            "width": 250,
+            "height": 35,
+            "size": 21,
+            "color": "#5C4057",
+            "max_lines": 1
+        },
+        {
+            "type": "text",
+            "slot": "purpose",
+            "x": 28,
+            "y": 182,
+            "width": 250,
+            "height": 50,
+            "size": 18,
+            "color": "#5C4057",
+            "max_lines": 2
+        }
+    ],
+    "customization": {
+        "controls": [
+            "qr"
+        ],
+        "artwork_layer": 0,
+        "defaults": {
+            "preset": "transparent",
+            "crop": "center",
+            "darkening": 0,
+            "show_tagline": true
+        }
+    }
+}

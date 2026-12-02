@@ -42,7 +42,8 @@
         "designs/proof-of-life/2/stamp.json",
         "designs/proof-of-life/3/stamp.json",
         "designs/proof-of-life/4/stamp.json",
-        "designs/proof-of-life/5/stamp.json"
+        "designs/proof-of-life/5/stamp.json",
+        "designs/keeps-me-going/1/stamp.json"
     ],
     "files": {
         "assets/fonts/NotoSans.ttf": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
@@ -171,7 +172,10 @@
         "assets/artwork/proof-of-life/landscape-composition-v4.json": "6f45517cbaa1e9ecdaa245af8911336aaa2ad2d324bd69407696e7040de236ad",
         "assets/artwork/proof-of-life-v4.png": "0c5dae86f8cc6acad7c4fa9bfa25b4d54bf2978917358c3ffcb3550ef680aefd",
         "designs/proof-of-life/5/stamp.json": "b72859d20bcf4509909a53e7e7bce4824966abf921c245812cbbb9b1c1f6e6a7",
-        "designs/proof-of-life/5/preview.png": "e1833218b28a7b3dc11786a9a958bd2a4d246bb687cf7c121ad67705541d4c82"
+        "designs/proof-of-life/5/preview.png": "e1833218b28a7b3dc11786a9a958bd2a4d246bb687cf7c121ad67705541d4c82",
+        "assets/artwork/keeps-me-going-v1.png": "5a81dd41dd12e382364233724713b34da3e23f59974d648c8b67b5efe23cf616",
+        "designs/keeps-me-going/1/stamp.json": "e90c341764d3b9d288202dcd64dfa2feec784ccb26bf2088960df84df99062f2",
+        "designs/keeps-me-going/1/preview.png": "5a81dd41dd12e382364233724713b34da3e23f59974d648c8b67b5efe23cf616"
     },
     "thumbnails": {
         "cats@1": "designs/cats/1/preview.png",
@@ -214,7 +218,8 @@
         "proof-of-life@2": "designs/proof-of-life/2/preview.png",
         "proof-of-life@3": "designs/proof-of-life/3/preview.png",
         "proof-of-life@4": "designs/proof-of-life/4/preview.png",
-        "proof-of-life@5": "designs/proof-of-life/5/preview.png"
+        "proof-of-life@5": "designs/proof-of-life/5/preview.png",
+        "keeps-me-going@1": "designs/keeps-me-going/1/preview.png"
     },
     "retired_designs": [
         "valentine"
