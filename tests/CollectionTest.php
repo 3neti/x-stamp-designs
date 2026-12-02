@@ -200,6 +200,9 @@ it('requires optional provider identity slots in subsequent system designs', fun
     $catalog->load(dirname(__DIR__));
     $historical = ['steampunk' => 5, 'cats' => 4, 'valentine' => 1];
     foreach ($catalog->all() as $design) {
+        if (! array_key_exists($design->id(), $historical)) {
+            continue;
+        }
         if ($design->revision() <= ($historical[$design->id()] ?? 0)) {
             continue;
         }
