@@ -3,15 +3,38 @@
 use LBHurtado\XStamp\Appearance;
 use LBHurtado\XStamp\Catalog;
 use LBHurtado\XStamp\Renderer;
+use LBHurtado\XStampDesigns\PayCodeStampContract;
 
 it('validates and renders every immutable design in the distributed collection', function () {
     $catalog = new Catalog;
     $catalog->load(dirname(__DIR__));
-    expect(array_count_values(array_map(fn ($design) => $design->id(), $catalog->all())))->toBe(['steampunk' => 8, 'cats' => 7, 'valentine' => 1, 'constellation' => 1, 'planetary-rose' => 1, 'jeans' => 1, 'anime-zoro' => 1, 'little-prince' => 1, 'black-parade' => 2, 'toblerone' => 1, 'aurora' => 1, 'davao-sunrise' => 1, 'addams-family' => 1, 'alice-wonderland' => 5, 'starbucks-frappuccinos' => 1, 'soafer' => 3, 'proof-of-life' => 5, 'keeps-me-going' => 1]);
+    expect(array_count_values(array_map(fn ($design) => $design->id(), $catalog->all())))->toBe(['steampunk' => 8, 'cats' => 7, 'valentine' => 1, 'constellation' => 1, 'planetary-rose' => 1, 'jeans' => 1, 'anime-zoro' => 1, 'little-prince' => 1, 'black-parade' => 2, 'toblerone' => 1, 'aurora' => 1, 'davao-sunrise' => 1, 'addams-family' => 1, 'alice-wonderland' => 5, 'starbucks-frappuccinos' => 1, 'soafer' => 4, 'proof-of-life' => 5, 'keeps-me-going' => 1]);
     foreach ($catalog->all() as $design) {
         expect($design->slots())->toContain('amount', 'recipient');
         $contents = (new Renderer)->png($design, ['amount' => '₱1,000.00']);
         expect(getimagesizefromstring($contents)[0])->toBe(1200);
+    }
+});
+
+it('requires and renders every Pay Code slot on each current selectable design', function () {
+    $catalog = new Catalog;
+    $catalog->load(dirname(__DIR__));
+    $latest = [];
+    foreach ($catalog->selectable() as $design) {
+        if (! isset($latest[$design->id()]) || $latest[$design->id()]->revision() < $design->revision()) {
+            $latest[$design->id()] = $design;
+        }
+    }
+
+    $renderer = new Renderer;
+    foreach ($latest as $design) {
+        $missing = array_values(array_diff(PayCodeStampContract::requiredSlots(), $design->slots()));
+        if ($missing !== []) {
+            throw new RuntimeException(sprintf('%s@%d is missing required Pay Code slots: %s', $design->id(), $design->revision(), implode(', ', $missing)));
+        }
+
+        $contents = $renderer->png($design, PayCodeStampContract::sampleSlots());
+        expect(getimagesizefromstring($contents))->toMatchArray([0 => 1200, 1 => 630]);
     }
 });
 
