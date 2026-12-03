@@ -46,6 +46,7 @@
         "designs/proof-of-life/5/stamp.json",
         "designs/keeps-me-going/1/stamp.json"
         ,"designs/money-adapts/1/stamp.json"
+        ,"designs/money-adapts/2/stamp.json"
     ],
     "files": {
         "assets/fonts/NotoSans.ttf": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
@@ -183,6 +184,8 @@
         ,"assets/artwork/money-adapts-v1.png": "c89039c9bb9a495551e215bebfd9e87d3fd68397afdc0873b65eac565177b163"
         ,"designs/money-adapts/1/stamp.json": "f82fc454ac6247e3f1eb52f5441dfbcd748bcede00dcf51902eb51479da8e982"
         ,"designs/money-adapts/1/preview.png": "c89039c9bb9a495551e215bebfd9e87d3fd68397afdc0873b65eac565177b163"
+        ,"designs/money-adapts/2/stamp.json": "27540bfac6998651ae6174625b6b83b556bd7c87bf099337d141c1aa7099c2d6"
+        ,"designs/money-adapts/2/preview.png": "c89039c9bb9a495551e215bebfd9e87d3fd68397afdc0873b65eac565177b163"
     },
     "thumbnails": {
         "cats@1": "designs/cats/1/preview.png",
@@ -229,6 +232,7 @@
         "proof-of-life@5": "designs/proof-of-life/5/preview.png",
         "keeps-me-going@1": "designs/keeps-me-going/1/preview.png"
         ,"money-adapts@1": "designs/money-adapts/1/preview.png"
+        ,"money-adapts@2": "designs/money-adapts/2/preview.png"
     },
     "retired_designs": [
         "valentine"
