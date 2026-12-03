@@ -1,0 +1,24 @@
+{
+  "schema": "x-stamp/1",
+  "id": "money-adapts",
+  "revision": 1,
+  "name": "Money Adapts",
+  "width": 1200,
+  "height": 630,
+  "background": "#FDFCFA",
+  "foreground": "#112B3F",
+  "font": "assets/fonts/NotoSans.ttf",
+  "layers": [
+    {"type":"image","x":0,"y":0,"width":1200,"height":630,"color":"#FDFCFA","asset":"assets/artwork/money-adapts-v1.png","fit":"cover","anchor":"center"},
+    {"type":"rectangle","x":875,"y":14,"width":294,"height":198,"radius":20,"color":"#FDFCFA","opacity":0.90},
+    {"type":"image","slot":"provider_logo","fit":"contain","x":891,"y":24,"width":32,"height":32,"color":"#112B3F"},
+    {"type":"text","slot":"provider_name","x":933,"y":22,"width":220,"height":28,"size":18,"color":"#112B3F","max_lines":1},
+    {"type":"text","slot":"brand","x":891,"y":58,"width":262,"height":24,"size":16,"color":"#112B3F","max_lines":1},
+    {"type":"text","slot":"amount","x":891,"y":84,"width":262,"height":44,"size":30,"color":"#112B3F","max_lines":1},
+    {"type":"text","slot":"recipient","x":891,"y":130,"width":262,"height":27,"size":18,"color":"#112B3F","max_lines":1},
+    {"type":"text","slot":"purpose","x":891,"y":158,"width":262,"height":30,"size":14,"color":"#112B3F","max_lines":2},
+    {"type":"text","slot":"expiry","x":891,"y":189,"width":125,"height":15,"size":11,"color":"#112B3F","max_lines":1},
+    {"type":"text","slot":"instructions","x":1020,"y":189,"width":133,"height":15,"size":11,"color":"#112B3F","max_lines":1}
+  ],
+  "customization":{"controls":["qr"],"artwork_layer":0,"defaults":{"preset":"transparent","crop":"center","darkening":0,"show_tagline":true}}
+}
