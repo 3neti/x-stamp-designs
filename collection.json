@@ -48,6 +48,7 @@
         ,"designs/money-adapts/1/stamp.json"
         ,"designs/money-adapts/2/stamp.json"
         ,"designs/money-adapts/3/stamp.json"
+        ,"designs/money-adapts/4/stamp.json"
     ],
     "files": {
         "assets/fonts/NotoSans.ttf": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
@@ -189,6 +190,8 @@
         ,"designs/money-adapts/2/preview.png": "c89039c9bb9a495551e215bebfd9e87d3fd68397afdc0873b65eac565177b163"
         ,"designs/money-adapts/3/stamp.json": "b28423822970d23cc2074ec827fc20996fb41a3f4a9a438b1ee93122f359079c"
         ,"designs/money-adapts/3/preview.png": "c89039c9bb9a495551e215bebfd9e87d3fd68397afdc0873b65eac565177b163"
+        ,"designs/money-adapts/4/stamp.json": "71ccc0ca9581b65de4e26cf93606dba52d6e9664bc536efdeb096aa55973bbec"
+        ,"designs/money-adapts/4/preview.png": "c89039c9bb9a495551e215bebfd9e87d3fd68397afdc0873b65eac565177b163"
     },
     "thumbnails": {
         "cats@1": "designs/cats/1/preview.png",
@@ -237,6 +240,7 @@
         ,"money-adapts@1": "designs/money-adapts/1/preview.png"
         ,"money-adapts@2": "designs/money-adapts/2/preview.png"
         ,"money-adapts@3": "designs/money-adapts/3/preview.png"
+        ,"money-adapts@4": "designs/money-adapts/4/preview.png"
     },
     "retired_designs": [
         "valentine"
