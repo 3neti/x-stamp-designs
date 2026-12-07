@@ -52,6 +52,7 @@
         ,"designs/money-adapts/5/stamp.json"
         ,"designs/failure-of-simultaneity/1/stamp.json"
         ,"designs/failure-of-simultaneity/2/stamp.json"
+        ,"designs/failure-of-simultaneity/3/stamp.json"
     ],
     "files": {
         "assets/fonts/NotoSans.ttf": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
@@ -204,6 +205,9 @@
         ,"assets/artwork/failure-of-simultaneity-v2.png": "519723ef5b89245935e98a8355afeec237995cc6ed46f32f0f16a93e5862ed52"
         ,"designs/failure-of-simultaneity/2/stamp.json": "6a24086c735a0a6116a6b00ce1f8f61b772924ce89c5dfcf9b0d6abe769e5e7a"
         ,"designs/failure-of-simultaneity/2/preview.png": "519723ef5b89245935e98a8355afeec237995cc6ed46f32f0f16a93e5862ed52"
+        ,"assets/artwork/a-new-hope-readability.png": "b4d1dd3c3c06279cf5a61f1a2373806121da3da42c4deb62f28b0bee617f1f57"
+        ,"designs/failure-of-simultaneity/3/stamp.json": "a4e159fc7c84a8384e376a086c76ce4537bb27467558d79de5a267be3e82b92e"
+        ,"designs/failure-of-simultaneity/3/preview.png": "519723ef5b89245935e98a8355afeec237995cc6ed46f32f0f16a93e5862ed52"
     },
     "thumbnails": {
         "cats@1": "designs/cats/1/preview.png",
@@ -256,6 +260,7 @@
         ,"money-adapts@5": "designs/money-adapts/5/preview.png"
         ,"failure-of-simultaneity@1": "designs/failure-of-simultaneity/1/preview.png"
         ,"failure-of-simultaneity@2": "designs/failure-of-simultaneity/2/preview.png"
+        ,"failure-of-simultaneity@3": "designs/failure-of-simultaneity/3/preview.png"
     },
     "retired_designs": [
         "valentine"
