@@ -53,6 +53,7 @@
         ,"designs/failure-of-simultaneity/1/stamp.json"
         ,"designs/failure-of-simultaneity/2/stamp.json"
         ,"designs/failure-of-simultaneity/3/stamp.json"
+        ,"designs/my-precious/1/stamp.json"
     ],
     "files": {
         "assets/fonts/NotoSans.ttf": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
@@ -208,6 +209,12 @@
         ,"assets/artwork/a-new-hope-readability.png": "b4d1dd3c3c06279cf5a61f1a2373806121da3da42c4deb62f28b0bee617f1f57"
         ,"designs/failure-of-simultaneity/3/stamp.json": "a4e159fc7c84a8384e376a086c76ce4537bb27467558d79de5a267be3e82b92e"
         ,"designs/failure-of-simultaneity/3/preview.png": "519723ef5b89245935e98a8355afeec237995cc6ed46f32f0f16a93e5862ed52"
+        ,"designs/my-precious/1/stamp.json": "3c169d0c0ec9a833a1d4621759769203c8e6bfc31ebb07eb114e223145c15c0f"
+        ,"designs/my-precious/1/preview.png": "ab0bc8d0cfea0343f770ff755d39126e96bca0aebd4afff957ae0308af4f482a"
+        ,"assets/artwork/my-precious-equilibrium-original.jpg": "81d93ba82b2ceb38a41609f7d388d9f9d4e51faa962d76e1243f604bb8d96f95"
+        ,"assets/artwork/my-precious-atmospheric.png": "37112a5010856d224f8e826c1ea17278a5874ca82c04341773ed7fa5ef4c23aa"
+        ,"assets/artwork/my-precious-pure.png": "b8e718125f71aef0b7252a99b7043a418f90f98e03f90f7a344b1b92599b8561"
+        ,"assets/artwork/my-precious-inscriptions.json": "0d8f1b396a1ddc5503e38de619830aeeaf3282379a2e90c832d3fc06d0dfa45e"
     },
     "thumbnails": {
         "cats@1": "designs/cats/1/preview.png",
@@ -261,6 +268,7 @@
         ,"failure-of-simultaneity@1": "designs/failure-of-simultaneity/1/preview.png"
         ,"failure-of-simultaneity@2": "designs/failure-of-simultaneity/2/preview.png"
         ,"failure-of-simultaneity@3": "designs/failure-of-simultaneity/3/preview.png"
+        ,"my-precious@1": "designs/my-precious/1/preview.png"
     },
     "retired_designs": [
         "valentine"

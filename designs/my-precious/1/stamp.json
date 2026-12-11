@@ -1,0 +1,116 @@
+{
+    "schema": "x-stamp/1",
+    "id": "my-precious",
+    "revision": 1,
+    "name": "My Precious!",
+    "width": 1200,
+    "height": 630,
+    "background": "#160B06",
+    "foreground": "#FFE0A0",
+    "font": "assets/fonts/NotoSans.ttf",
+    "layers": [
+        {
+            "type": "image",
+            "x": 0,
+            "y": 0,
+            "width": 1200,
+            "height": 630,
+            "color": "#160B06",
+            "asset": "assets/artwork/my-precious-atmospheric.png",
+            "fit": "cover",
+            "anchor": "center"
+        },
+        {
+            "type": "text",
+            "x": 54,
+            "y": 520,
+            "width": 300,
+            "height": 30,
+            "size": 20,
+            "color": "#FFE0A0",
+            "slot": "brand",
+            "max_lines": 1
+        },
+        {
+            "type": "text",
+            "x": 54,
+            "y": 548,
+            "width": 330,
+            "height": 60,
+            "size": 42,
+            "color": "#FFF0C2",
+            "slot": "amount",
+            "max_lines": 1
+        },
+        {
+            "type": "text",
+            "x": 410,
+            "y": 535,
+            "width": 300,
+            "height": 34,
+            "size": 22,
+            "color": "#FFE0A0",
+            "slot": "recipient",
+            "max_lines": 1
+        },
+        {
+            "type": "text",
+            "x": 410,
+            "y": 570,
+            "width": 350,
+            "height": 32,
+            "size": 18,
+            "color": "#FFE0A0",
+            "slot": "purpose",
+            "max_lines": 1
+        },
+        {
+            "type": "text",
+            "x": 790,
+            "y": 535,
+            "width": 330,
+            "height": 30,
+            "size": 18,
+            "color": "#FFE0A0",
+            "slot": "expiry",
+            "max_lines": 1
+        },
+        {
+            "type": "text",
+            "x": 790,
+            "y": 570,
+            "width": 330,
+            "height": 32,
+            "size": 16,
+            "color": "#FFE0A0",
+            "slot": "instructions",
+            "max_lines": 1
+        },
+        {
+            "type": "image",
+            "slot": "provider_logo",
+            "fit": "contain",
+            "x": 54,
+            "y": 482,
+            "width": 34,
+            "height": 34,
+            "color": "#FFE0A0"
+        },
+        {
+            "type": "text",
+            "slot": "provider_name",
+            "x": 96,
+            "y": 485,
+            "width": 260,
+            "height": 28,
+            "size": 16,
+            "color": "#FFE0A0",
+            "max_lines": 1
+        }
+    ],
+    "customization": {
+        "controls": ["qr"],
+        "artwork_layer": 0,
+        "defaults": {"preset": "transparent", "crop": "center", "darkening": 0, "show_tagline": false}
+    }
+}
