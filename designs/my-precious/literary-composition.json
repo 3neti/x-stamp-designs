@@ -1,0 +1,28 @@
+{
+    "design_id": "my-precious",
+    "base_revision": 2,
+    "base_artwork": "assets/artwork/my-precious-cinematic-v2.png",
+    "status": "english_finalized",
+    "revision": 3,
+    "stamp_proof": "designs/my-precious/3/preview.png",
+    "layers": [
+        "assets/artwork/my-precious/literary-clean-background.png",
+        "designs/my-precious/english-literary.svg"
+    ],
+    "background_calligraphy": "Decorative artwork; linguistic verification deferred",
+    "english_lines": [
+        "One ring. Seven symbols.",
+        "Forged in silence.",
+        "Awakened by a name only the fire remembers."
+    ],
+    "layout": {
+        "extra_gap_after_line": 1,
+        "placement": "Existing centered literary block below the ring",
+        "typography": "Match the approved serif and italic hierarchy in muted antique gold"
+    },
+    "quenya": null,
+    "tengwar": {
+        "mode": "Classical Quenya",
+        "transcription": null
+    }
+}

@@ -55,6 +55,7 @@
         ,"designs/failure-of-simultaneity/3/stamp.json"
         ,"designs/my-precious/1/stamp.json"
         ,"designs/my-precious/2/stamp.json"
+        ,"designs/my-precious/3/stamp.json"
     ],
     "files": {
         "assets/fonts/NotoSans.ttf": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
@@ -219,6 +220,9 @@
         ,"assets/artwork/my-precious-cinematic-v2.png": "7edf04b68f022e4db5332faf118001d96c84a78cb7d604b9df7cfcea25b66cab"
         ,"designs/my-precious/2/stamp.json": "89706ff57eecdd02e7bd7bc94fe75e369db312ea3b6c1b59313cecec39b1dd92"
         ,"designs/my-precious/2/preview.png": "dea1798294f45c55885fd56334d4ee19343e8dd0a1e74d0d5098a574aff9d163"
+        ,"designs/my-precious/3/stamp.json": "961c494a3cdc0364d89ae7d807425d99c20207a9c229eb45ec82e450cbc1a129"
+        ,"designs/my-precious/3/preview.png": "78d423e165b3251604ee54cb1c1a9d4d46e3d07b3488b257feee11dc23c7730a"
+        ,"assets/artwork/my-precious/literary-stamp-art.png": "1aecc767f598affe94f1dbd7bbe09f4ca3c8b357e040e52603d2023fc38ce987"
     },
     "thumbnails": {
         "cats@1": "designs/cats/1/preview.png",
@@ -274,6 +278,7 @@
         ,"failure-of-simultaneity@3": "designs/failure-of-simultaneity/3/preview.png"
         ,"my-precious@1": "designs/my-precious/1/preview.png"
         ,"my-precious@2": "designs/my-precious/2/preview.png"
+        ,"my-precious@3": "designs/my-precious/3/preview.png"
     },
     "retired_designs": [
         "valentine"
