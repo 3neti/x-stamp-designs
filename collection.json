@@ -56,8 +56,12 @@
         ,"designs/my-precious/1/stamp.json"
         ,"designs/my-precious/2/stamp.json"
         ,"designs/my-precious/3/stamp.json"
+        ,"designs/unbearable/1/stamp.json"
     ],
     "files": {
+        "assets/artwork/unbearable-distance-v1.png": "1666f2cef1cf492242cb4c2899d933c42f3dfae6760cf814413e0b17fd1912c6",
+        "designs/unbearable/1/stamp.json": "cd1bde56c63c66da091db48c6f32df1e842a4176eb87e3cce668e2707c34c426",
+        "designs/unbearable/1/preview.png": "51248a11e3eebaa5047177eb29ac08825a4b5af2ad42418639338a4792b86517",
         "assets/fonts/NotoSans.ttf": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
         "assets/fonts/OFL.txt": "e2e177a32561584d4fc13aaa3cd8e53758a12910f013fe9ca125419111722029",
         "designs/cats/1/stamp.json": "7ec6d4b59a45716c43b82e28d0814cf9640468f6f2f5b55dd12341508058b53f",
@@ -279,6 +283,7 @@
         ,"my-precious@1": "designs/my-precious/1/preview.png"
         ,"my-precious@2": "designs/my-precious/2/preview.png"
         ,"my-precious@3": "designs/my-precious/3/preview.png"
+        ,"unbearable@1": "designs/unbearable/1/preview.png"
     },
     "retired_designs": [
         "valentine"
