@@ -59,6 +59,10 @@
         ,"designs/unbearable/1/stamp.json"
     ],
     "files": {
+        "assets/3neti/stamps/my-precious/320.9b50810fcc089a0582266f293e20b965cb0bf6e19ca3859089a0537ae0ffa337.webp": "9b50810fcc089a0582266f293e20b965cb0bf6e19ca3859089a0537ae0ffa337",
+        "assets/3neti/stamps/my-precious/640.0206b0d6d5657a7ba8229ab21f1908c2b9ea9f07af002ce6bb884319fd36e836.webp": "0206b0d6d5657a7ba8229ab21f1908c2b9ea9f07af002ce6bb884319fd36e836",
+        "assets/3neti/stamps/unbearable/320.e2e784c877f019120f0ffed9101a409b6ce85ac359b753a440c834c0a817f4b5.webp": "e2e784c877f019120f0ffed9101a409b6ce85ac359b753a440c834c0a817f4b5",
+        "assets/3neti/stamps/unbearable/640.e9e26712aae926973f8ac53dc8e5624f43279dbc808c3d4c6aaa42bbc2f84377.webp": "e9e26712aae926973f8ac53dc8e5624f43279dbc808c3d4c6aaa42bbc2f84377",
         "assets/artwork/unbearable-distance-v1.png": "1666f2cef1cf492242cb4c2899d933c42f3dfae6760cf814413e0b17fd1912c6",
         "designs/unbearable/1/stamp.json": "cd1bde56c63c66da091db48c6f32df1e842a4176eb87e3cce668e2707c34c426",
         "designs/unbearable/1/preview.png": "1666f2cef1cf492242cb4c2899d933c42f3dfae6760cf814413e0b17fd1912c6",
@@ -284,6 +288,10 @@
         ,"my-precious@2": "designs/my-precious/2/preview.png"
         ,"my-precious@3": "designs/my-precious/3/preview.png"
         ,"unbearable@1": "designs/unbearable/1/preview.png"
+        ,"my-precious@3:320": "assets/3neti/stamps/my-precious/320.9b50810fcc089a0582266f293e20b965cb0bf6e19ca3859089a0537ae0ffa337.webp"
+        ,"my-precious@3:640": "assets/3neti/stamps/my-precious/640.0206b0d6d5657a7ba8229ab21f1908c2b9ea9f07af002ce6bb884319fd36e836.webp"
+        ,"unbearable@1:320": "assets/3neti/stamps/unbearable/320.e2e784c877f019120f0ffed9101a409b6ce85ac359b753a440c834c0a817f4b5.webp"
+        ,"unbearable@1:640": "assets/3neti/stamps/unbearable/640.e9e26712aae926973f8ac53dc8e5624f43279dbc808c3d4c6aaa42bbc2f84377.webp"
     },
     "retired_designs": [
         "valentine"

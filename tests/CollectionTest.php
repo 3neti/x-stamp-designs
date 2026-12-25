@@ -5,6 +5,20 @@ use LBHurtado\XStamp\Catalog;
 use LBHurtado\XStamp\Renderer;
 use LBHurtado\XStampDesigns\PayCodeStampContract;
 
+it('registers artwork thumbnail variants with dimensions and content-addressed paths', function () {
+    $root = dirname(__DIR__);
+    $manifest = json_decode(file_get_contents($root.'/collection.json'), true, 512, JSON_THROW_ON_ERROR);
+    foreach (['my-precious@3', 'unbearable@1'] as $key) {
+        foreach ([320, 640] as $width) {
+            $path = $manifest['thumbnails'][$key.':'.$width];
+            $hash = hash_file('sha256', $root.'/'.$path);
+            expect(basename($path))->toBe($width.'.'.$hash.'.webp')
+                ->and($manifest['files'][$path])->toBe($hash)
+                ->and(getimagesize($root.'/'.$path))->toMatchArray([0 => $width, 2 => IMAGETYPE_WEBP]);
+        }
+    }
+});
+
 it('validates and renders every immutable design in the distributed collection', function () {
     $catalog = new Catalog;
     $catalog->load(dirname(__DIR__));
